@@ -1,0 +1,100 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #1e3a8a;
+    color:white;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    margin-top: 10px;
+}
+
+nav a{
+    color:white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+.hero{
+    text-align: center;
+    padding: 60px 20px;
+}
+.hero h2{
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+.container {
+    width:80%;
+    margin: 40px auto;
+    text-align: center;
+}
+.card,.ticket-card{
+    background: white;
+    padding: 30 px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px
+    rgba(0,0,0,0,1);
+    max-width: 500px;
+    margin: auto;
+}
+input{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.btn{
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #2563eb;
+    color:white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor:pointer;
+}
+.btn:hover{
+    background: #1d4ed8;
+}
+.seat-box{
+    display: grid;
+    grid-template-columns: repeat(4,80px);
+    gap:15px;
+    justify-content: center;
+    margin-bottom:30px;
+}
+.seat{
+    background: #10b981;
+    color:white;
+    padding:20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.booked{
+    background:#ef4444;
+}
+
+.ticket-card p{
+    margin:10px 0;
+}
+footer{
+    margin-top: 40px;
+    background: #111827;
+    color:white;
+    text-align: center;
+    padding: 15px;
+}

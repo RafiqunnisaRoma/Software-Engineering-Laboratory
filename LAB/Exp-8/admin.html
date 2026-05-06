@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Admin Dashboard</h1>
+</header>
+
+<div class="container">
+
+    <!-- Dashboard Cards -->
+    <div class="dashboard">
+
+        <div class="card-box blue">
+            <h3>Total Bookings</h3>
+            <p>3</p>
+        </div>
+
+        <div class="card-box green">
+            <h3>Confirmed</h3>
+            <p>2</p>
+        </div>
+
+        <div class="card-box red">
+            <h3>Conflicts</h3>
+            <p>1</p>
+        </div>
+
+    </div>
+
+    <!-- Table -->
+    <h2>Booking Records</h2>
+
+    <table class="table">
+        <tr>
+            <th>Name</th>
+            <th>Room</th>
+            <th>Check-in</th>
+            <th>Check-out</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>Kumu</td>
+            <td>AC</td>
+            <td>10 Apr</td>
+            <td>12 Apr</td>
+            <td class="ok">Confirmed</td>
+        </tr>
+
+        <tr>
+            <td>Faria</td>
+            <td>AC</td>
+            <td>11 Apr</td>
+            <td>13 Apr</td>
+            <td class="conflict">Conflict</td>
+        </tr>
+
+        <tr>
+            <td>Debid </td>
+            <td>Non-AC</td>
+            <td>15 Apr</td>
+            <td>16 Apr</td>
+            <td class="ok">Confirmed</td>
+        </tr>
+
+    </table>
+
+    <!-- Info -->
+    <div class="info-box">
+        <h3>Conflict Handling</h3>
+        <p>Overlapping bookings → conflict detected (demo)</p>
+    </div>
+
+</div>
+
+</body>
+</html>
